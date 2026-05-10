@@ -1,0 +1,26 @@
+[
+  {
+    "table": "patents",
+    "record_count": 9454161
+  },
+  {
+    "table": "inventors",
+    "record_count": 4294034
+  },
+  {
+    "table": "companies",
+    "record_count": 572495
+  },
+  {
+    "table": "locations",
+    "record_count": 100452
+  },
+  {
+    "table": "patent_inventors",
+    "record_count": 24035239
+  },
+  {
+    "table": "patent_companies",
+    "record_count": 8748737
+  }
+]

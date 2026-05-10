@@ -1,0 +1,22 @@
+[
+  {
+    "inventor_id":"fl:sh_ln:yamazaki-59",
+    "name":"Shunpei Yamazaki",
+    "patent_count":6787
+  },
+  {
+    "inventor_id":"fl:ki_ln:silverbrook-1",
+    "name":"Kia Silverbrook",
+    "patent_count":4778
+  },
+  {
+    "inventor_id":"fl:ta_ln:luo-5",
+    "name":"Tao Luo",
+    "patent_count":4490
+  },
+  {
+    "inventor_id":"fl:jo_ln:ive-4",
+    "name":"Jonathan P. Ive",
+    "patent_count":2947
+  }
+]

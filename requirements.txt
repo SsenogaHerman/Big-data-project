@@ -1,0 +1,8 @@
+# Core dependencies for Patent Data Pipeline
+# Note: sqlite3 is part of Python standard library and not listed here
+
+pandas>=2.0.0
+pyyaml>=6.0
+hypothesis>=6.0.0
+pytest>=7.0.0
+psutil>=5.9.0

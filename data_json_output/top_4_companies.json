@@ -1,0 +1,22 @@
+[
+  {
+    "company_id":"533e0469-baac-46b7-9576-669db08092eb",
+    "name":"SAMSUNG DISPLAY CO., LTD.",
+    "patent_count":174536
+  },
+  {
+    "company_id":"29b8f534-149e-443c-b76b-3c4a222da89c",
+    "name":"International Business Machines Corporation",
+    "patent_count":164083
+  },
+  {
+    "company_id":"dfdf1f1a-8f22-41dc-a7f0-855bde20ca67",
+    "name":"CANON KABUSHIKI KAISHA",
+    "patent_count":91331
+  },
+  {
+    "company_id":"55bc7465-2823-418d-9835-41d555c610a6",
+    "name":"SONY GROUP CORPORATION",
+    "patent_count":62911
+  }
+]

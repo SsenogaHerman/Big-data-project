@@ -1,0 +1,47 @@
+# Logs
+logs/
+*.log
+
+# Output files
+output/
+
+# Data files
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.tsv
+
+
+# Kiro AI assistant folder
+.kiro/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/

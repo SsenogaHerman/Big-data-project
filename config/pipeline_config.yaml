@@ -1,0 +1,30 @@
+# Patent Data Pipeline Configuration
+
+# File processing
+external_hdd_path: "/mnt/external/patent_data"  # Path to external HDD with source data
+local_data_path: "./data_raw"  # Local temporary storage for processing
+chunk_size: 10000  # Number of rows to process per chunk
+
+# Database
+db_path: "./data/patents.db"  # SQLite database file path
+batch_size: 1000  # Number of rows per batch insert
+max_retries: 3  # Maximum connection retry attempts
+
+# Data cleaning
+missing_value_strategy: "drop"  # Options: drop, fill, keep
+remove_duplicates: true  # Remove duplicate records based on primary keys
+normalize_text: true  # Normalize text fields (trim whitespace, standardize case)
+
+# Logging
+log_level: "INFO"  # Options: DEBUG, INFO, WARNING, ERROR
+log_file: "./logs/pipeline.log"  # Log file path
+log_max_size: 10485760  # 10MB in bytes
+log_backup_count: 5  # Number of backup log files to keep
+
+# Output
+output_dir: "./output"  # Directory for query results and reports
+default_output_format: "console"  # Options: console, csv, json
+
+# Memory management
+memory_warning_threshold: 0.8  # Warn at 80% memory usage
+memory_critical_threshold: 0.9  # Take action at 90% memory usage
